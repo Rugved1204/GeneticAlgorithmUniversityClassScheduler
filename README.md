@@ -18,8 +18,3 @@ A research on creation of metaheuristic university class timetable scheduling so
 1. Numpy
 2. PyQT5
 3. psutil
-
-### Educational Documentation
-Complete educational documentation of the project can be downloaded at https://drive.google.com/open?id=1Txkrphrg0dZyLGcn_g8pVzp7HpruoEVA
-
-*For more information, please contact me at edceliz01@gmail.com.*
